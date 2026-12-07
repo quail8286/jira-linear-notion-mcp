@@ -1,0 +1,7 @@
+{
+  "package": "jira-linear-notion-mcp",
+  "target": "Linear, Jira & Notion Sprint Sync Model Context Protocol Server",
+  "version": "v2.7.0",
+  "arch": "x86_64",
+  "salt": "f23626"
+}
